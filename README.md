@@ -1,0 +1,2 @@
+# Heart-Disease-Prediction-Using-Random-Forest-Algorithm-
+Heart Disease Prediction Using Random Forest Algorithm.Heart disease is one of the major causes of death worldwide. Early prediction of heart disease can help in taking preventive measures and saving lives. Machine learning techniques are widely used to predict heart disease based on patient health data.This System helps doctors and patients take e
